@@ -1,0 +1,12 @@
+{
+  "name": "Simple Markdown Editor",
+  "kind": "program",
+  "themes": ["dark", "light"],
+  "switches": ["--no-explorer", "--dark"],
+  "sample": "README.md",
+  "change": {"key": "Ctrl+Plus", "writes": "zoom"},
+  "remembers place": true,
+  "typing": "Ctrl+F",
+  "editor": {"class": "Scintilla", "settings": "mode = write\n"},
+  "appid": "445C2E10-AA4A-41B8-B39C-2DF20D203453"
+}
